@@ -13,9 +13,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rift Wrist — League mouse settings",
+  title: "League of Legends Mouse Settings for Wrist Flick | Rift Wrist",
   description:
-    "Wrist-flick League of Legends mouse settings with pointer acceleration off.",
+    "League of Legends DPI and mouse settings for wrist-flick players. Turn pointer acceleration off, start at 1600 DPI, and keep mouse speed at 50.",
+  keywords: [
+    "League of Legends mouse settings",
+    "LoL DPI",
+    "wrist flick",
+    "disable mouse acceleration",
+    "League mouse speed",
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

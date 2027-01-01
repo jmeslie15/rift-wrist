@@ -2,6 +2,7 @@
   "name": "rift-wrist",
   "version": "0.1.0",
   "private": true,
+  "description": "League of Legends mouse settings for wrist-flick players who want pointer acceleration off.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
